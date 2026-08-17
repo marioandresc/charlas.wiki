@@ -1,0 +1,13 @@
+¿Qué es este proyecto?
+Este repositorio conserva conversaciones reales mantenidas durante procesos de exploración y aprendizaje con modelos de IA.
+
+Las conversaciones no fueron creadas originalmente como un benchmark. La IA fue utilizada como:
+
+guía;
+compañero de exploración;
+maestro;
+crítico del razonamiento;
+contraparte para comprobar si los saltos conceptuales eran coherentes.
+El interés metodológico apareció después. Al observar el corpus, surgió la posibilidad de estudiar qué sucede cuando una persona desarrolla ideas en tiempo real junto con una IA.
+
+https://github.com/marioandresc/charlas/blob/main/README.md
